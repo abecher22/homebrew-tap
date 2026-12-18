@@ -5,20 +5,20 @@
 class Cvescan < Formula
   desc "Detect known CVEs affecting software installed on your machine, via the NVD and OSV.dev APIs"
   homepage "https://github.com/abecher22/cvescan"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/abecher22/cvescan/releases/download/v0.2.0/cvescan_0.2.0_darwin_amd64.tar.gz"
-      sha256 "435911ff5055699ca51658f2744da7f8218fbe35c428dc6aaaa64a577fd00bf8"
+      url "https://github.com/abecher22/cvescan/releases/download/v0.3.0/cvescan_0.3.0_darwin_amd64.tar.gz"
+      sha256 "110c8052e09b3981e107b013cfcfe675db257dbb72291412a8dc1201f5ac6e7f"
 
       define_method(:install) do
         bin.install "cvescan"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/abecher22/cvescan/releases/download/v0.2.0/cvescan_0.2.0_darwin_arm64.tar.gz"
-      sha256 "91c7137e639ccc830138a29b722988c447c045693a088446fde16fe2ddccb59a"
+      url "https://github.com/abecher22/cvescan/releases/download/v0.3.0/cvescan_0.3.0_darwin_arm64.tar.gz"
+      sha256 "dd54dd746e5ab30ce391b9bb169bf01ecb0890600ad5d4b980fcccedaa507406"
 
       define_method(:install) do
         bin.install "cvescan"
@@ -28,15 +28,15 @@ class Cvescan < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/abecher22/cvescan/releases/download/v0.2.0/cvescan_0.2.0_linux_amd64.tar.gz"
-      sha256 "c3f880f4eb31987871dbf6e43e36055d56eeefade376146df315ad4bfe0fee01"
+      url "https://github.com/abecher22/cvescan/releases/download/v0.3.0/cvescan_0.3.0_linux_amd64.tar.gz"
+      sha256 "e2191318cd06008b03359e420479814a675e220ea53528c22b1efa0bc8170d5b"
       define_method(:install) do
         bin.install "cvescan"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/abecher22/cvescan/releases/download/v0.2.0/cvescan_0.2.0_linux_arm64.tar.gz"
-      sha256 "10134e2c6a7ffe1bb56d23dadf503427d4b7423c7cc3c8e5e6230c1602fba19b"
+      url "https://github.com/abecher22/cvescan/releases/download/v0.3.0/cvescan_0.3.0_linux_arm64.tar.gz"
+      sha256 "75713768ca563a98c4e8294f830b08d74d2c8cf24d7b7a856fa8e587e72c3e91"
       define_method(:install) do
         bin.install "cvescan"
       end
